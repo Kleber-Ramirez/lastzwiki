@@ -1,771 +1,671 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- ================================================
-       PÁGINA PRINCIPAL / HOME
-       ================================================ -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lastzwiki.com/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <!-- ================================================
-       GUÍAS / GUIDES
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/guia-principiantes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/guia-principiantes.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/guia-principiantes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/beginner-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/beginner-guide.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/guia-principiantes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/guia-principiantes.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/guia-principiantes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/beginner-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/beginner-guide.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/beginner-guide.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/guia-principiantes.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/guia-principiantes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/beginner-guide.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/beginner-guide.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       ESTRATEGIA / STRATEGY
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/estrategia.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/estrategia.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/estrategia.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/strategy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/strategy.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/estrategia.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/estrategia.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/estrategia.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/strategy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/strategy.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/strategy.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/estrategia.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/estrategia.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/strategy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/strategy.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       LABORATORIO / LABORATORY
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/laboratorio.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/laboratorio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/laboratorio.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/laboratory.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/laboratory.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/laboratorio.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/laboratorio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/laboratorio.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/laboratory.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/laboratory.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/laboratory.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/laboratorio.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/laboratorio.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/laboratory.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/laboratory.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       TALLER / WORKSHOP
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/taller.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/taller.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/oficina.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/workshop.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/workshop.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/oficina.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/taller.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/oficina.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/workshop.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/workshop.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/workshop.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/taller.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/oficina.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/workshop.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/workshop.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       TEMPORADAS / SEASONS
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/temporada-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-2.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-2.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-2.html"/>
-    <lastmod>2026-03-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/temporada-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-2.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-2.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-2.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/season-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-2.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-2.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-2.html"/>
-    <lastmod>2026-03-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/temporada-3.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-3.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-3.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-3.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-3.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/temporada-3.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-3.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-3.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-3.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-3.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/season-3.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-3.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-3.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-3.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-3.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/temporada-4.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-4.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-4.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-4.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-4.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/temporada-4.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-4.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-4.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-4.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-4.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/season-4.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-4.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-4.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-4.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-4.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       TIENDA / STORE
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/tienda.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/tienda.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/loja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/store.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/store.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/loja.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/tienda.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/loja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/store.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/store.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/store.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/tienda.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/loja.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/store.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/store.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       EDIFICIOS / BUILDINGS
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/edificios.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/buildings.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/buildings.html"/>
-    <lastmod>2026-03-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/edificios.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/buildings.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/buildings.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/buildings.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/buildings.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/buildings.html"/>
-    <lastmod>2026-03-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       HÉROES / HEROES
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/heroes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/heroes.html"/>
-    <lastmod>2026-03-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/heroes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/heroes.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/heroes.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/heroes.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/heroes.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- ================================================
-       EVENTOS / EVENTS
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/eventos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/eventos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/eventos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/events.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/events.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/eventos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/eventos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/eventos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/events.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/events.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/events.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/eventos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/eventos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/events.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/events.html"/>
-    <lastmod>2026-03-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- ================================================
-       ALIANZAS / ALLIANCES
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/alianzas.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/alianzas.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/aliancas.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/alliances.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/alliances.html"/>
-    <lastmod>2026-02-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/aliancas.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/alianzas.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/aliancas.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/alliances.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/alliances.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://lastzwiki.com/en/about.html</loc>
+    <lastmod>2026-05-31</lastmod>
   </url>
   <url>
     <loc>https://lastzwiki.com/en/alliances.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/alianzas.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/aliancas.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/alliances.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/alliances.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- ================================================
-       RANKING
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/ranking.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/ranking.html"/>
-    <lastmod>2026-02-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://lastzwiki.com/pt/ranking.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/ranking.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/ranking.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/ranking.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/ranking.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       TIER LIST
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/tierlist-edificios.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/tierlist-edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/tierlist-edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/building-tierlist.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/building-tierlist.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/tierlist-edificios.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/tierlist-edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/tierlist-edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/building-tierlist.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/building-tierlist.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://lastzwiki.com/en/beginner-guide.html</loc>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://lastzwiki.com/en/building-tierlist.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/tierlist-edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/tierlist-edificios.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/building-tierlist.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/building-tierlist.html"/>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- ================================================
-       COMUNIDAD / COMMUNITY
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/comunidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/comunidad.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/comunidade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/community.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/community.html"/>
-    <lastmod>2026-02-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://lastzwiki.com/pt/comunidade.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/comunidad.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/comunidade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/community.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/community.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://lastzwiki.com/en/buildings.html</loc>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://lastzwiki.com/en/community.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/comunidad.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/comunidade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/community.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/community.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- ================================================
-       PÁGINAS INSTITUCIONALES / ABOUT
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/sobre-nosotros.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/sobre-nosotros.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/sobre-nos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/about.html"/>
-    <lastmod>2026-02-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/sobre-nos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/sobre-nosotros.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/sobre-nos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/about.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/sobre-nosotros.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/sobre-nos.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/about.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/contacto.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/contacto.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/contato.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/contact.html"/>
-    <lastmod>2026-02-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/contato.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/contacto.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/contato.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/contact.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-08-03</lastmod>
   </url>
   <url>
     <loc>https://lastzwiki.com/en/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/contacto.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/contato.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/contact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/contact.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- ================================================
-       PÁGINAS LEGALES / LEGAL
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/privacidad.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/privacidade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/privacy.html"/>
-    <lastmod>2026-02-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/privacidade.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/privacidade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/privacy.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/privacidad.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/privacidade.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/privacy.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/terminos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/terminos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/termons.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/terms.html"/>
-    <lastmod>2026-02-15</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/termons.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/terminos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/termons.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/terms.html"/>
-    <lastmod>2026-04-03</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/en/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/terminos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/termons.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/terms.html"/>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
-  <!-- ================================================
-       CALENDARIO DE EVENTOS / EVENTS CALENDAR
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/eventos-calendario.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/eventos-calendario.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/eventos-calendario.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/events-calendar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/events-calendar.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://lastzwiki.com/pt/eventos-calendario.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/eventos-calendario.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/eventos-calendario.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/events-calendar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/events-calendar.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-08-03</lastmod>
   </url>
   <url>
     <loc>https://lastzwiki.com/en/events-calendar.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/eventos-calendario.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/eventos-calendario.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/events-calendar.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/events-calendar.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-    <!-- ================================================
-       CONSEJOS / TIPS (nuevas)
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/consejos.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/consejos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/dicas.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/tips.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/tips.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://lastzwiki.com/pt/dicas.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/consejos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/dicas.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/tips.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/tips.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://lastzwiki.com/en/events.html</loc>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://lastzwiki.com/en/tips.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/consejos.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/dicas.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/tips.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/tips.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- ================================================
-       TEMPORADA 5 / SEASON 5
-       ================================================ -->
-  <url>
-    <loc>https://lastzwiki.com/temporada-5.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-5.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-5.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-5.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-5.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://lastzwiki.com/en/halloween.html</loc>
+    <lastmod>2026-10-29</lastmod>
   </url>
   <url>
-    <loc>https://lastzwiki.com/pt/temporada-5.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-5.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-5.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-5.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-5.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://lastzwiki.com/en/heroes.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-alma.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-angelina.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-atenea.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-audrey.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-bella.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-chinatsu.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-cristina.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-elizabeth.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-emilia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-eva.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-evelyn.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-fiona.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-giselle.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-halina.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-isabella.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-katrina.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-laura.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-leah.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-lysia.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-maria.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-mia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-miranda.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-natalia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-nyx.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-oliveira.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-sakura.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-scarlett.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-selena.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-sofia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-vivian.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/heroes/hero-william.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/laboratory.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/privacy.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/season-2.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/season-3.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/season-4.html</loc>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://lastzwiki.com/en/season-5.html</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://lastzwiki.com/temporada-5.html"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://lastzwiki.com/pt/temporada-5.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lastzwiki.com/en/season-5.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lastzwiki.com/en/season-5.html"/>
-    <lastmod>2026-06-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-11-18</lastmod>
   </url>
-
+  <url>
+    <loc>https://lastzwiki.com/en/season-6.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/store.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/strategy.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/terms.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/thanksgiving.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/tips.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/volcano.html</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/en/workshop.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/alianzas.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/comunidad.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/consejos.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/contacto.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/dia-de-gracias.html</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/edificios.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/estrategia.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/eventos-calendario.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/eventos.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/guia-principiantes.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/halloween.html</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-alma.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-angelina.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-atenea.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-audrey.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-bella.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-chinatsu.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-cristina.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-elizabeth.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-emilia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-eva.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-evelyn.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-fiona.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-giselle.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-halina.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-isabella.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-katrina.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-laura.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-leah.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-lysia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-maria.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-mia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-miranda.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-natalia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-nyx.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-oliveira.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-sakura.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-scarlett.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-selena.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-sofia.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-vivian.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/heroes/heroe-william.html</loc>
+    <lastmod>2026-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/laboratorio.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/privacidad.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/sobre-nosotros.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/taller.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/temporada-2.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/temporada-3.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/temporada-4.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/temporada-5.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/temporada-6.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/terminos.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/tienda.html</loc>
+    <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/tierlist-edificios.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/volcan.html</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/aliancas.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/comunidade.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/contato.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/dicas.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/edificios.html</loc>
+    <lastmod>2026-08-13</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/estrategia.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/eventos-calendario.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/eventos.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-alma.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-angelina.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-atenea.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-audrey.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-bella.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-chinatsu.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-cristina.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-elizabeth.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-emilia.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-eva.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-evelyn.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-fiona.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-giselle.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-halina.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-isabella.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-katrina.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-laura.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-leah.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-lysia.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-maria.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-mia.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-miranda.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-natalia.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-nyx.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-oliveira.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-sakura.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-scarlett.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-selena.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-sofia.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-vivian.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/heroes/heroi-william.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/laboratorio.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/loja.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/oficina.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/privacidade.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/sobre-nos.html</loc>
+    <lastmod>2026-05-31</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/temporada-2.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/temporada-3.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/temporada-4.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/temporada-5.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/temporada-6.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/tierlist-edificios.html</loc>
+    <lastmod>2026-08-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lastzwiki.com/pt/volcan.html</loc>
+    <lastmod>2026-10-29</lastmod>
+  </url>
 </urlset>

@@ -141,6 +141,11 @@ section h2 {
   box-shadow: 0 8px 24px rgba(196, 30, 58, 0.3);
 }
 
+.season-card:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 3px;
+}
+
 .season-card-img {
   position: relative;
   height: 160px;
@@ -158,7 +163,7 @@ section h2 {
   transform: scale(1.05);
 }
 
-/* Colores con contraste accesible (antes eran reglas !important aparte) */
+/* Insignias */
 .season-badge {
   position: absolute;
   top: 0.6rem;
@@ -175,6 +180,7 @@ section h2 {
 .season-badge.s3 { background: #1a5fa8; }
 .season-badge.s4 { background: #5a8a03; }
 .season-badge.s5 { background: #8b0000; border: 1px solid #c41e3a; }
+.season-badge.s6 { background: #14513c; border: 1px solid #2f9e75; color: #e3b95f; }
 
 .season-new {
   font-size: 0.7rem;
@@ -214,6 +220,138 @@ section h2 {
   transition: color 0.2s;
 }
 
+/* ── Tarjeta destacada (temporada nueva, ancho completo) ── */
+.season-card.featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  border-color: rgba(47, 158, 117, 0.45);
+}
+
+.season-card.featured:hover {
+  border-color: #2f9e75;
+  box-shadow: 0 8px 24px rgba(47, 158, 117, 0.3);
+}
+
+.season-card.featured .season-card-img {
+  flex: 0 0 38%;
+  height: auto;
+  min-height: 260px;
+}
+
+.season-card.featured .season-card-img img {
+  object-position: center 55%;
+}
+
+.season-card.featured .season-card-body {
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.season-card.featured h3 { font-size: 1.3rem; }
+.season-card.featured p  { font-size: 0.95rem; color: #aaa; flex: none; }
+.season-card.featured .season-link { color: #e3b95f; font-size: 0.9rem; }
+
+@media (max-width: 700px) {
+  .season-card.featured { flex-direction: column; }
+  .season-card.featured .season-card-img { flex: none; min-height: 0; height: 200px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .season-card,
+  .season-card-img img { transition: none; }
+  .season-card:hover { transform: none; }
+  .season-card:hover .season-card-img img { transform: none; }
+}
+/* ── S6: tarjeta destacada con identidad propia ── */
+.season-badge.s6 {
+  background: #14513c !important;
+  border: 1px solid #2f9e75;
+  color: #e3b95f !important;
+}
+
+.season-card.featured {
+  position: relative;
+  background: linear-gradient(135deg, #0b2418 0%, #0e1a14 45%, #0e0e0e 100%);
+}
+
+/* franja superior tipo friso mesoamericano */
+.season-card.featured::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 5px;
+  z-index: 2;
+  background: repeating-linear-gradient(90deg, #cfa660 0 10px, #2f9e75 10px 20px, #0c1a13 20px 26px);
+}
+
+/* la imagen se funde con el fondo */
+.season-card.featured .season-card-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 55%, rgba(11, 36, 24, 0.95) 100%);
+  pointer-events: none;
+}
+
+.season-card.featured h3 {
+  color: #3fbf8a;
+  font-size: 1.6rem;
+  text-shadow: 0 0 16px rgba(47, 158, 117, 0.45);
+}
+
+.season-card.featured .season-new {
+  background: rgba(184, 226, 60, 0.15);
+  color: #b8e23c;
+  border: 1px solid rgba(184, 226, 60, 0.35);
+}
+
+.season-card.featured p strong { color: #fff; }
+
+.season-note {
+  color: #7fd3b0;
+  font-size: 0.82rem;
+  margin: 0 0 0.9rem;
+}
+
+.season-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.9rem;
+}
+
+.season-chips span {
+  font-size: 0.72rem;
+  background: rgba(47, 158, 117, 0.12);
+  border: 1px solid rgba(47, 158, 117, 0.35);
+  color: #7fd3b0;
+  padding: 0.15rem 0.6rem;
+  border-radius: 20px;
+}
+
+/* botón de acción (va después de .season-card:hover .season-link para ganar) */
+.season-card.featured .season-link {
+  display: inline-block;
+  align-self: flex-start;
+  background: #2f9e75;
+  color: #04130c;
+  font-weight: 800;
+  padding: 0.5rem 1.1rem;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.season-card.featured:hover .season-link {
+  background: #b8e23c;
+  color: #04130c;
+}
+
+@media (max-width: 700px) {
+  .season-card.featured .season-card-img::after {
+    background: linear-gradient(180deg, transparent 55%, rgba(11, 36, 24, 0.95) 100%);
+  }
+}
+/* Hover del enlace (al final para ganar sobre .featured) */
 .season-card:hover .season-link { color: #fff; }
 
 /* ===== TEASERS: LABORATORY + WORKSHOP ===== */
